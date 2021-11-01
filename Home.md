@@ -1,0 +1,12 @@
+## Welcome to the endurance_app wiki!
+
+[Endurance](https://github.com/mickeysaddai/Endurance/wiki/Home/_edit)
+
+Endurance Design Documents
+
+* [MVP List](https://github.com/mickeysaddai/Endurance/wiki/MVP-List)
+* [Schema](https://github.com/mickeysaddai/Endurance/wiki/Schema)
+* [Database Schema](https://github.com/mickeysaddai/Endurance/wiki/Schema)
+* [Sample State](https://github.com/mickeysaddai/Endurance/wiki/Sample-State)
+* [Frontend Routes and Components](https://github.com/mickeysaddai/Endurance/wiki/Frontend-Routes-and-Components)
+* [Backend Routes](https://github.com/mickeysaddai/Endurance/wiki/Backend-Routes)
