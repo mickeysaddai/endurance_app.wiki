@@ -1,0 +1,20 @@
+
++ `/`
+  + `Splash`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/feed`
+  + `WorkoutIndex`
+    + `WorkoutIndexItem`
++ `/users/:userId`
+  + `ProfileComponent`
+  + `WorkoutIndex`
+    + `WorkoutIndexItem`
++ `/workouts/new`
+  + `WorkoutForm`
++ `/workouts/:workoutId`
+  + `WorkoutShow`
++ `/workouts/:workoutId/edit`
+  + `WorkoutForm`
