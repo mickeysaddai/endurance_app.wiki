@@ -1,10 +1,10 @@
 ## Welcome to the endurance_app wiki!
 
-[Endurance](https://github.com/mickeysaddai/Endurance/wiki/Home/_edit)
+[Endurance](https://github.com/mickeysaddai/endurance_app/wiki/Home/_edit)
 
 Endurance Design Documents
 
-* [MVP List](https://github.com/mickeysaddai/Endurance/wiki/MVP-List)
+* [MVP List](https://github.com/mickeysaddai/endurance_app/wiki/MVP-List)
 * [Schema](https://github.com/mickeysaddai/Endurance/wiki/Schema)
 * [Database Schema](https://github.com/mickeysaddai/Endurance/wiki/Schema)
 * [Sample State](https://github.com/mickeysaddai/Endurance/wiki/Sample-State)
