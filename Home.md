@@ -9,4 +9,4 @@ Endurance Design Documents
 * [Database Schema](https://github.com/mickeysaddai/Endurance/wiki/Schema)
 * [Sample State](https://github.com/mickeysaddai/Endurance/wiki/Sample-State)
 * [Frontend Routes and Components](https://github.com/mickeysaddai/Endurance/wiki/Frontend-Routes-and-Components)
-* [Backend Routes](https://github.com/mickeysaddai/Endurance/wiki/Backend-Routes)
+* [Backend Routes](https://github.com/mickeysaddai/endurance_app/wiki/Backend-Routes)
